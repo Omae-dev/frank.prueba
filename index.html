@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="css/stylesincio.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <title>Desarrollo Web</title>
+</head>
+<body>
+<header>
+    <hr>
+<h1 id="titulo_inicio" class="display-4" >Infraestructura de Internet</h1>
+     <h1 id="enlaces">
+    <a class="link-primary" id="pag_inicio" style="font-size: x-large;" href="index.html">Inicio</a>
+    <a class="link-info" id="pag_info" style="font-size: x-large;" href="info.html">Info</a>
+    <a class="link-danger" id="pag_cdn" style="font-size: x-large;" href="cdn.html">CDN</a>
+    <a class="link-success" id="pag_hosting" style="font-size: x-large;" href="hostingydns.html">Hosting</a>
+    </h1>
+    <hr>
+    </header>
+    
+<main class="container">
+
+<h2 style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+   <mark> ¿Qué es y para que sirve? </mark></h2>
+
+    <p class="text-center" style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+
+    Internet funciona gracias a una gran infraestructura física distribuida en todo el planeta. 
+    <p class="fw-semibold" style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    Esta red permite transportar enormes cantidades de datos entre continentes, países y ciudades en pocos segundos. 
+    Para hacerlo, se utilizan diferentes tecnologías de comunicación y redes de alta capacidad.</p>
+
+    </p>
+</p>
+
+<h2 style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    Backbones (Columna vertebral del Internet)</h2>
+
+
+<p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: larger;">
+Redes de fibra óptica: Estas atraviesan miles de kilómetros por vía terrestre y cables
+submarinos. Transportan alrededor del 95% del tráfico internacional de datos.
+Presentan una latencia muy baja, generalmente entre 5 y 80 ms, lo que permite una
+comunicación casi instantánea. (1000 ms = 1 segundo)
+</p>
+
+<p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: larger;">
+Satélites tradicionales GEO (Geoestacionarios a unos 36 000 - 38 000 km de altitud):
+Son unos 500 a 600 satélites que actualmente representan menos del 2-3 % del
+tráfico internacional.
+Presentan una latencia alta (alrededor de 500 ms o más) debido a la gran distancia
+entre la Tierra y el satélite.
+</p>
+
+<p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: larger;">
+Constelaciones LEO (Low Earth Orbit, órbita terrestre baja): Son redes de miles de
+satélites a unos 200 - 2000 km de distancia y representan un 2-3% del tráfico total.
+Starlink de SpaceX es un ejemplo.
+Ofrecen una latencia baja (entre 25 y 50 ms), similar a la de las redes terrestres.
+</p>
+
+
+<h2 style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    ISP (Proveedores de Servicios de Internet)</h2>
+
+<p style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+    Son empresas que administran y conectan dispositivos a Internet, organizadas por niveles:</p>
+    
+<p style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+Nivel 1: Dueños de los backbones globales, interconectan continentes. Lumen, AT&T, Verizon,
+Google, Meta, Starlink (también vende a usuarios finales).</p>
+<p style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+Nivel 2: Operadores nacionales/regionales, compran a Nivel 1. En Argentina: ARSAT, Telecom
+(Personal), Movistar y Claro.</p>
+<p style="font-size: larger; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+Nivel 3: Llevan Internet a hogares/negocios (servicios de “última milla”) compran a Nivel 2.
+Región de Valle Medio: Patagonia Data, Arroba Sur, Zunet, Orbith, etc.</p>
+
+</main>
+
+
+
+
+
+            <div id="carouselExample" class="carousel slide, container"  >
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imgs/data_center.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imgs/imagen_dns.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imgs/toninas.webp" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<footer>Frank</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+body {
+    background-color: aquamarine;
+}
+
+#titulo_inicio {
+    text-align: center;
+}
+
+footer {
+    background-color: black;
+    align-self: center;
+    margin-top: 100px;
+    color: white;
+    text-align: center;
+}
+
+#enlaces {
+    text-align: center;
+}
